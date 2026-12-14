@@ -1,5 +1,7 @@
 # techshop — КР №5. SPA интернет-магазина на React
 
+[Открыть магазин на GitHub Pages](https://67mirea-monster67.github.io/kr5-react-shop/)
+
 Сидлецкий Павел Сергеевич, ЭФБО-06-25  
 Дисциплина «Фронтенд и бэкенд разработка»
 
@@ -14,7 +16,7 @@ npm ci
 npm run dev
 ```
 
-Откройте адрес из терминала, обычно http://localhost:5173/. Для проверки кода используйте `npm run lint`, для сборки — `npm run build`, для просмотра сборки — `npm run preview`. При размещении на сервере настройте возврат index.html для маршрутов SPA.
+Откройте адрес из терминала, обычно http://localhost:5173/. Для проверки кода используйте `npm run lint`, для сборки — `npm run build`, для просмотра сборки — `npm run preview`. Для GitHub Pages выполните `npm run build:pages`. Ветка `gh-pages` содержит файлы из dist. Копия index.html в 404.html позволяет открывать вложенные маршруты напрямую.
 
 ## Маршруты
 
